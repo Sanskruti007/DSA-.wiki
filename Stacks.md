@@ -1,4 +1,4 @@
-# 1]Stacks1
+# Stacks1
 ```
 #include <math.h>
 #include <stdlib.h>
@@ -96,7 +96,7 @@ int main() {
     return 0;
 }
 ```
-# 2] Stacks2
+# Stacks2
 ```
 #include <math.h>
 #include <stdlib.h>
