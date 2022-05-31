@@ -19,7 +19,9 @@ SinglyLinkedListNode* insertNodeAtTail(SinglyLinkedListNode* head, int data)
     cur->next = temp;
     return head;
 }
+```
 # 2] Insert a node at a specific position
+```
  *
  * The function is expected to return an INTEGER_SINGLY_LINKED_LIST.
  * The function accepts following parameters:
@@ -67,6 +69,7 @@ SinglyLinkedListNode* insertNodeAtPosition(SinglyLinkedListNode* llist, int data
         return llist;
     }
 }
+```
 # 3]Insertion a node at head
 ```
 /*
