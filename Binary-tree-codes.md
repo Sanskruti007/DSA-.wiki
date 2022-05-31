@@ -1,5 +1,5 @@
 # Types of insertion for Binary Search Tree
-## Typedef Pointer
+## 1] Typedef Pointer
 ```
 
 typedef struct binary_tree
